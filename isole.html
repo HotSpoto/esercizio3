@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le isole - Economia delle isole minori</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="index.html" class="voce-navigazione">Home</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione attiva"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <span class="freccia-tendina" aria-hidden="true"></span>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <a href="isole.html" class="link-tutte-isole">
+                Tutte le isole (6)
+                <span class="freccia-tutte-isole" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="isole.html?arcipelago=eolie" class="gruppo-arcipelago">Isole Eolie</a>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <a href="isole.html?arcipelago=egadi" class="gruppo-arcipelago">Isole Egadi</a>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="testimonianze.html" class="voce-navigazione">Testimonianze</a></li>
+          <li><a href="dati.html" class="voce-navigazione">I dati</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe sezione-eroe-compatto">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+        <h1 class="titolo-principale">Le isole</h1>
+        <p class="sottotitolo-eroe">
+          Catalogo delle sei isole minori siciliane tra Eolie ed Egadi: ritmo stagionale, presidio residente e attività economiche.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="catalogo-isole">
+      <div class="contenitore">
+        <div class="intestazione-filtro-dati">
+          <div>
+            <h2 class="titolo-sezione" id="titolo-catalogo">Tutte le isole (6)</h2>
+            <p class="sottotitolo-sezione senza-margine-inferiore" id="sottotitolo-catalogo">
+              Filtra per arcipelago per isolare le Eolie o le Egadi.
+            </p>
+          </div>
+
+          <div class="gruppo-filtri-arcipelago" role="group" aria-label="Filtra isole per arcipelago">
+            <button type="button" class="pulsante-filtro attivo" data-arcipelago="tutte">Tutte (6)</button>
+            <button type="button" class="pulsante-filtro" data-arcipelago="eolie">Eolie (3)</button>
+            <button type="button" class="pulsante-filtro" data-arcipelago="egadi">Egadi (3)</button>
+          </div>
+        </div>
+
+        <div class="griglia-catalogo-isole" id="griglia-catalogo-isole">
+          <article class="scheda-catalogo-isola" data-arcipelago="eolie">
+            <a href="alicudi.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-alicudi.jpg" alt="Veduta dell'isola di Alicudi" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Eolie</span>
+                <span class="abitanti-catalogo-isola">~70 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="alicudi.html">Alicudi</a></h3>
+              <p class="descrizione-catalogo-isola">
+                L'isola più remota e ripida delle Eolie: pochissima ricettività estiva, trasporto ancora legato ai muli e vita invernale fatta di pesca costiera e manutenzione.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="alicudi.html" class="link-scheda-isola">Approfondisci Alicudi &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="scheda-catalogo-isola" data-arcipelago="eolie">
+            <a href="stromboli.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-stromboli.jpg" alt="Veduta dell'isola di Stromboli con il vulcano" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Eolie</span>
+                <span class="abitanti-catalogo-isola">~500 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="stromboli.html">Stromboli</a></h3>
+              <p class="descrizione-catalogo-isola">
+                Sospesa tra il turismo vulcanico e nautico dei mesi caldi e l'isolamento invernale scandito dal mare, dalle reti da pesca e dalla manutenzione dell'isola.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="stromboli.html" class="link-scheda-isola">Approfondisci Stromboli &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="scheda-catalogo-isola" data-arcipelago="eolie">
+            <a href="salina.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-salina.jpg" alt="Veduta dell'isola di Salina" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Eolie</span>
+                <span class="abitanti-catalogo-isola">~2.581 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="salina.html">Salina</a></h3>
+              <p class="descrizione-catalogo-isola">
+                Ospitalità, enologia e cantieri vincolati alle mareggiate e alle ordinanze estive, affiancati d'inverno da agricoltura (vigne e capperi), pesca e servizi locali.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="salina.html" class="link-scheda-isola">Approfondisci Salina &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="scheda-catalogo-isola" data-arcipelago="egadi">
+            <a href="favignana.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-favignana.jpg" alt="Veduta dell'isola di Favignana" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Egadi</span>
+                <span class="abitanti-catalogo-isola">~4.289 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="favignana.html">Favignana</a></h3>
+              <p class="descrizione-catalogo-isola">
+                Picco estivo di noleggio nautico, ristorazione e flussi turistici intensi, seguito dal calo autunnale e dal presidio di pesca, cantieristica e manutenzioni.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="favignana.html" class="link-scheda-isola">Approfondisci Favignana &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="scheda-catalogo-isola" data-arcipelago="egadi">
+            <a href="marettimo.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-marettimo.jpg" alt="Veduta dell'isola di Marettimo" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Egadi</span>
+                <span class="abitanti-catalogo-isola">~300 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="marettimo.html">Marettimo</a></h3>
+              <p class="descrizione-catalogo-isola">
+                Alternanza tra escursioni in barca, diving e accoglienza estiva e pluriattività invernale centrata sulla pesca artigianale e sulla cura delle imbarcazioni.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="marettimo.html" class="link-scheda-isola">Approfondisci Marettimo &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="scheda-catalogo-isola" data-arcipelago="egadi">
+            <a href="levanzo.html" class="immagine-catalogo-isola">
+              <img src="img/paesaggio-levanzo.jpg" alt="Veduta dell'isola di Levanzo" />
+            </a>
+            <div class="corpo-catalogo-isola">
+              <div class="intestazione-catalogo-isola">
+                <span class="arcipelago-catalogo-isola">Isole Egadi</span>
+                <span class="abitanti-catalogo-isola">~226 abitanti</span>
+              </div>
+              <h3 class="titolo-catalogo-isola"><a href="levanzo.html">Levanzo</a></h3>
+              <p class="descrizione-catalogo-isola">
+                La più piccola delle Egadi: escursionismo giornaliero concentrato in estate e ritorno d'inverno alla pesca di sussistenza e alla cura ordinaria delle case.
+              </p>
+              <div class="piede-catalogo-isola">
+                <a href="levanzo.html" class="link-scheda-isola">Approfondisci Levanzo &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+
+    const pulsantiArcipelago = document.querySelectorAll(".pulsante-filtro[data-arcipelago]");
+    const schedeCatalogo = document.querySelectorAll(".scheda-catalogo-isola");
+    const titoloCatalogo = document.getElementById("titolo-catalogo");
+    const sottotitoloCatalogo = document.getElementById("sottotitolo-catalogo");
+
+    const intestazioniFiltro = {
+      tutte: {
+        titolo: "Tutte le isole (6)",
+        sottotitolo: "Filtra per arcipelago per isolare le Eolie o le Egadi."
+      },
+      eolie: {
+        titolo: "Isole Eolie (3)",
+        sottotitolo: "Alicudi, Stromboli e Salina: l'arcipelago eoliano tra turismo stagionale e presidio residente."
+      },
+      egadi: {
+        titolo: "Isole Egadi (3)",
+        sottotitolo: "Favignana, Marettimo e Levanzo: l'arcipelago egadino tra flussi estivi, pesca e manutenzione."
+      }
+    };
+
+    function applicaFiltroArcipelago(valore) {
+      const filtro = intestazioniFiltro[valore] ? valore : "tutte";
+
+      pulsantiArcipelago.forEach((btn) => {
+        const attivo = btn.getAttribute("data-arcipelago") === filtro;
+        btn.classList.toggle("attivo", attivo);
+        btn.setAttribute("aria-pressed", String(attivo));
+      });
+
+      schedeCatalogo.forEach((scheda) => {
+        const arc = scheda.getAttribute("data-arcipelago");
+        scheda.hidden = filtro !== "tutte" && arc !== filtro;
+      });
+
+      titoloCatalogo.textContent = intestazioniFiltro[filtro].titolo;
+      sottotitoloCatalogo.textContent = intestazioniFiltro[filtro].sottotitolo;
+    }
+
+    pulsantiArcipelago.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const scelto = btn.getAttribute("data-arcipelago");
+        applicaFiltroArcipelago(scelto);
+        const url = new URL(window.location.href);
+        if (scelto === "tutte") {
+          url.searchParams.delete("arcipelago");
+        } else {
+          url.searchParams.set("arcipelago", scelto);
+        }
+        window.history.replaceState({}, "", url.toString());
+      });
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const arcipelagoIniziale = (params.get("arcipelago") || "tutte").toLowerCase();
+    applicaFiltroArcipelago(arcipelagoIniziale);
+  </script>
+</body>
+</html>

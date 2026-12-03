@@ -32,7 +32,7 @@
         </button>
 
         <ul class="menu-navigazione" id="menu-principale">
-          <li><a href="progetto.html" class="voce-navigazione">Il progetto</a></li>
+          <li><a href="index.html" class="voce-navigazione">Home</a></li>
           <li class="elemento-tendina">
             <button
               type="button"
@@ -46,14 +46,18 @@
             </button>
 
             <div class="pannello-isole" id="tendina-isole" hidden>
-              <div class="gruppo-arcipelago">Isole Eolie</div>
+              <a href="isole.html" class="link-tutte-isole">
+                Tutte le isole (6)
+                <span class="freccia-tutte-isole" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="isole.html?arcipelago=eolie" class="gruppo-arcipelago">Isole Eolie</a>
               <ul class="lista-isole">
                 <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
                 <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
                 <li><a href="salina.html" class="link-isola">Salina</a></li>
               </ul>
 
-              <div class="gruppo-arcipelago">Isole Egadi</div>
+              <a href="isole.html?arcipelago=egadi" class="gruppo-arcipelago">Isole Egadi</a>
               <ul class="lista-isole">
                 <li><a href="favignana.html" class="link-isola">Favignana</a></li>
                 <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
@@ -222,13 +226,83 @@
         </div>
       </div>
     </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="gianni-latino">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Gianni Latino - Alicudi</h2>
+        <p class="sottotitolo-sezione">Pescatore e residente</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Sentieri, muli e brevi finestre d'estate</h3>
+              <p>
+                "D'estate i muli portano valigie e provviste su per la pietra, tra scalinate ripide e poche camere o case in affitto. Anche nei mesi più movimentati, Alicudi mantiene ritmi ridotti e una ricettività molto contenuta rispetto ai centri maggiori."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>L'inverno tra pesca artigianale e manutenzione</h3>
+              <p>
+                "Quando l'estate finisce e i collegamenti si fanno più esposti alle mareggiate, restano sull'isola pochi abitanti. Tra riparazioni domestiche, cura dei sentieri e piccole uscite in barca per la pesca costiera, il lavoro invernale serve a tenere viva la comunità fino alla bella stagione."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="alicudi.html" class="autore-card">Esplora l'isola di Alicudi &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/gianni-latino.jpg" alt="Ritratto di Gianni Latino ad Alicudi" />
+          </figure>
+        </div>
+      </div>
+    </section>
+    
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="orazio-trimarchi">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Orazio Trimarchi - Levanzo</h2>
+        <p class="sottotitolo-sezione">Pescatore e residente</p>
+
+        <div class="griglia-testimonianza immagine-sinistra">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Giornate veloci d'estate tra barche e calette</h3>
+              <p>
+                "In estate Levanzo vive soprattutto di escursioni di giornata: arrivano barche e visitatori per poche ore tra le calette e il borgo, con un ritmo rapido e concentrato nei mesi caldi."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>L'inverno tra pesca di sussistenza e cura delle case</h3>
+              <p>
+                "Quando l'estate finisce e il mare si fa più capriccioso, restiamo in pochi sull'isola. Tra pesca di sussistenza e manutenzione ordinaria delle case, l'inverno serve a tenere in ordine il paese in attesa della stagione successiva."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="levanzo.html" class="autore-card">Esplora l'isola di Levanzo &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/orazio-trimarchi.jpg" alt="Ritratto di Orazio Trimarchi a Levanzo" />
+          </figure>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie-di-pagina">
     <div class="contenitore contenuto-pie-di-pagina">
       <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
       <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
-        <a href="progetto.html">Il progetto</a>
+        <a href="index.html">Home</a>
         <span aria-hidden="true">&middot;</span>
         <a href="isole.html">Le isole</a>
         <span aria-hidden="true">&middot;</span>

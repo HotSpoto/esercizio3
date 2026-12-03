@@ -32,7 +32,7 @@
         </button>
 
         <ul class="menu-navigazione" id="menu-principale">
-          <li><a href="progetto.html" class="voce-navigazione">Il progetto</a></li>
+          <li><a href="index.html" class="voce-navigazione">Home</a></li>
           <li class="elemento-tendina">
             <button
               type="button"
@@ -46,14 +46,18 @@
             </button>
 
             <div class="pannello-isole" id="tendina-isole" hidden>
-              <div class="gruppo-arcipelago">Isole Eolie</div>
+              <a href="isole.html" class="link-tutte-isole">
+                Tutte le isole (6)
+                <span class="freccia-tutte-isole" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="isole.html?arcipelago=eolie" class="gruppo-arcipelago">Isole Eolie</a>
               <ul class="lista-isole">
                 <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
                 <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
                 <li><a href="salina.html" class="link-isola">Salina</a></li>
               </ul>
 
-              <div class="gruppo-arcipelago">Isole Egadi</div>
+              <a href="isole.html?arcipelago=egadi" class="gruppo-arcipelago">Isole Egadi</a>
               <ul class="lista-isole">
                 <li><a href="favignana.html" class="link-isola">Favignana</a></li>
                 <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
@@ -379,7 +383,7 @@
     <div class="contenitore contenuto-pie-di-pagina">
       <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
       <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
-        <a href="progetto.html">Il progetto</a>
+        <a href="index.html">Home</a>
         <span aria-hidden="true">&middot;</span>
         <a href="isole.html">Le isole</a>
         <span aria-hidden="true">&middot;</span>

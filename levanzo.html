@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Levanzo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="index.html" class="voce-navigazione">Home</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione attiva"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <svg viewBox="0 0 12 12" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 4.5L6 8L9.5 4.5" />
+              </svg>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <a href="isole.html" class="link-tutte-isole">
+                Tutte le isole (6)
+                <span class="freccia-tutte-isole" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="isole.html?arcipelago=eolie" class="gruppo-arcipelago">Isole Eolie</a>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <a href="isole.html?arcipelago=egadi" class="gruppo-arcipelago">Isole Egadi</a>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="testimonianze.html" class="voce-navigazione">Testimonianze</a></li>
+          <li><a href="dati.html" class="voce-navigazione">I dati</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+
+        <nav class="percorso-pagina" aria-label="Percorso di navigazione">
+          <a href="isole.html">Isole</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="isole.html?arcipelago=egadi">Egadi</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="levanzo.html" class="corrente" aria-current="page">Levanzo</a>
+        </nav>
+
+        <h1 class="titolo-principale">Levanzo</h1>
+        <p class="sottotitolo-eroe">
+          Escursioni di giornata d'estate e cura del borgo d'inverno: il ritmo stagionale di Levanzo.
+        </p>
+
+        <div class="griglia-mosaico">
+          <article class="scheda-mosaico scheda-principale">
+            <img
+              src="img/paesaggio-levanzo.jpg"
+              alt="Veduta dell'isola di Levanzo con il borgo affacciato sul mare"
+            />
+          </article>
+
+          <article class="scheda-mosaico scheda-citazione">
+            <img
+              src="img/orazio-trimarchi.jpg"
+              alt="Ritratto di Orazio Trimarchi a Levanzo"
+            />
+            <div class="contenuto-scheda">
+              <p class="testo-citazione">
+                “In estate Levanzo vive soprattutto di escursioni di giornata; d'inverno restiamo in pochi tra mare e case.”
+              </p>
+              <a href="#testimonianza" class="collegamento-scheda">Orazio Trimarchi, pescatore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-mosaico scheda-grafico-anteprima">
+            <img
+              src="img/grafico-economia-levanzo.jpg"
+              alt="Grafico dell'economia di Levanzo durante l'anno"
+            />
+            <div class="contenuto-scheda">
+              <a href="#dati" class="collegamento-scheda">Economia durante l'anno &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="testo-introduttivo">
+          A Levanzo, la più piccola delle Egadi, l'anno si divide tra il movimento rapido delle escursioni estive e la quiete dei mesi freddi. Nei mesi caldi arrivano barche e visitatori per poche ore tra calette e borgo, mentre d'inverno il presidio residente si dedica alla pesca di sussistenza e alla manutenzione ordinaria.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="dati">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">I dati visualizzati</h2>
+        <p class="sottotitolo-sezione">
+          Il contrasto tra le brevi escursioni estive e il presidio invernale tra pesca e manutenzione
+        </p>
+
+        <figure class="riquadro-grafico">
+          <img
+            class="immagine-grafico"
+            src="img/grafico-economia-levanzo.jpg"
+            alt="Grafico sulle presenze giornaliere stimate a Levanzo tra inverno ed estate"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="testimonianza">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">La testimonianza di Orazio Trimarchi</h2>
+        <p class="sottotitolo-sezione">Calette d'estate e presidio invernale</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Giornate veloci d'estate tra barche e calette</h3>
+              <p>
+                In estate Levanzo vive soprattutto di escursioni di giornata: arrivano barche e visitatori per poche ore tra le calette e il borgo, con un ritmo rapido e concentrato nei mesi caldi.
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>L'inverno tra pesca di sussistenza e cura delle case</h3>
+              <p>
+                Quando l'estate finisce e il mare si fa più capriccioso, restiamo in pochi sull'isola. Tra pesca di sussistenza e manutenzione ordinaria delle case, l'inverno serve a tenere in ordine il paese in attesa della stagione successiva.
+              </p>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img
+              src="img/orazio-trimarchi.jpg"
+              alt="Ritratto di Orazio Trimarchi a Levanzo"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+<script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

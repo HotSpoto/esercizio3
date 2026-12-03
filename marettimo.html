@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marettimo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="index.html" class="voce-navigazione">Home</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione attiva"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <svg viewBox="0 0 12 12" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 4.5L6 8L9.5 4.5" />
+              </svg>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <a href="isole.html" class="link-tutte-isole">
+                Tutte le isole (6)
+                <span class="freccia-tutte-isole" aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="isole.html?arcipelago=eolie" class="gruppo-arcipelago">Isole Eolie</a>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <a href="isole.html?arcipelago=egadi" class="gruppo-arcipelago">Isole Egadi</a>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="testimonianze.html" class="voce-navigazione">Testimonianze</a></li>
+          <li><a href="dati.html" class="voce-navigazione">I dati</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+
+        <nav class="percorso-pagina" aria-label="Percorso di navigazione">
+          <a href="isole.html">Isole</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="isole.html?arcipelago=egadi">Egadi</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="marettimo.html" class="corrente" aria-current="page">Marettimo</a>
+        </nav>
+
+        <h1 class="titolo-principale">Marettimo</h1>
+        <p class="sottotitolo-eroe">
+          Escursioni in barca d'estate e pesca di sussistenza d'inverno: la pluriattività quotidiana a Marettimo.
+        </p>
+
+        <div class="griglia-mosaico">
+          <article class="scheda-mosaico scheda-principale">
+            <img
+              src="img/paesaggio-marettimo.jpg"
+              alt="Veduta dell'isola di Marettimo tra coste rocciose e mare"
+            />
+          </article>
+
+          <article class="scheda-mosaico scheda-citazione">
+            <img
+              src="img/giulia-cristaldi.jpg"
+              alt="Ritratto di Giulia Cristaldi a Marettimo"
+            />
+            <div class="contenuto-scheda">
+              <p class="testo-citazione">
+                “D'estate accompagno i visitatori lungo le grotte e le calette; appena finisce settembre rimetto a bordo le nasse.”
+              </p>
+              <a href="#testimonianza" class="collegamento-scheda">Giulia Cristaldi, pescatrice &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-mosaico scheda-grafico-anteprima">
+            <img
+              src="img/grafico-economia-marettimo.jpg"
+              alt="Grafico dell'economia di Marettimo durante l'anno"
+            />
+            <div class="contenuto-scheda">
+              <a href="#dati" class="collegamento-scheda">Economia durante l'anno &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="testo-introduttivo">
+          A Marettimo la vita sul mare si trasforma con il cambiare delle stagioni. Durante i mesi caldi l'isola accoglie visitatori interessati a calette, grotte, immersioni ed escursioni in barca; d'inverno il ritmo rallenta e il lavoro torna a ruotare attorno alla pesca artigianale e alla cura delle imbarcazioni.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="dati">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">I dati visualizzati</h2>
+        <p class="sottotitolo-sezione">
+          Il passaggio tra escursioni marittime e accoglienza estiva e la pesca di sussistenza nei mesi invernali
+        </p>
+
+        <figure class="riquadro-grafico">
+          <img
+            class="immagine-grafico"
+            src="img/grafico-economia-marettimo.jpg"
+            alt="Grafico sulle presenze giornaliere stimate a Marettimo tra inverno ed estate"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="testimonianza">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">La testimonianza di Giulia Cristaldi</h2>
+        <p class="sottotitolo-sezione">Dalle escursioni in barca alle nasse</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Due mestieri nella stessa barca</h3>
+              <p>
+                D'estate accompagno i visitatori lungo le grotte e le calette dell'area marina protetta, adattando la barca alle escursioni giornaliere. Appena finisce settembre smonto i tendalini, rimetto a bordo le nasse e torno a fare il mestiere di famiglia.
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>La pesca di sussistenza nei mesi freddi</h3>
+              <p>
+                D'inverno riparo le reti sul molo e vivo di pesca di sussistenza, uscendo solo nelle finestre di bonaccia tra una perturbazione e l'altra. Qui la pluriattività non è una scelta romantica: è l'unico modo per restare a vivere sull'isola tutto l'anno.
+              </p>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img
+              src="img/giulia-cristaldi.jpg"
+              alt="Ritratto di Giulia Cristaldi a Marettimo"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+<script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

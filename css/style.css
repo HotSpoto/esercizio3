@@ -73,7 +73,7 @@ body {
 .intestazione-sito {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: 100;
   background-color: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -85,14 +85,33 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
 
 .marchio {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  margin-left: -8px;
+  border-radius: 6px;
   font-size: 18px;
   font-weight: 700;
   color: var(--testo-principale);
   text-decoration: none;
   letter-spacing: -0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.marchio:hover {
+  background-color: rgba(255, 255, 255, 0.65);
+  color: #B85D00;
+}
+
+.marchio:active {
+  color: #B85D00;
+  transform: scale(0.98);
 }
 
 .pulsante-burger {
@@ -145,10 +164,12 @@ body {
   align-items: center;
   gap: 8px;
   list-style: none;
+  flex-shrink: 0;
 }
 
 .elemento-tendina {
   position: relative;
+  z-index: 110;
 }
 
 .voce-navigazione {
@@ -164,11 +185,14 @@ body {
   font-weight: 400;
   color: #262626;
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
 }
 
 .voce-navigazione.attiva,
+.voce-navigazione.corrente,
 .voce-navigazione[aria-current="page"] {
   font-weight: 700;
   color: var(--testo-principale);
@@ -190,9 +214,23 @@ body {
   transform: scale(0.98);
 }
 
+.voce-navigazione svg {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+}
+
+.voce-navigazione[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
 .freccia-tendina {
   width: 6px;
   height: 6px;
+  flex-shrink: 0;
   border-right: 1.6px solid currentColor;
   border-bottom: 1.6px solid currentColor;
   opacity: 0.75;
@@ -208,22 +246,55 @@ body {
   position: absolute;
   top: calc(100% + 8px);
   left: 0;
-  width: 210px;
+  width: 240px;
   display: flex;
   flex-direction: column;
   background-color: #FFFFFF;
   border: 1px solid #E5E5E5;
   border-radius: 10px;
-  box-shadow: 0 12px 32px rgba(20, 20, 20, 0.1);
+  box-shadow: 0 12px 32px rgba(20, 20, 20, 0.12);
   overflow: hidden;
-  z-index: 30;
+  z-index: 9999;
 }
 
 .pannello-isole[hidden] {
   display: none;
 }
 
+.link-tutte-isole {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--testo-principale);
+  text-decoration: none;
+  background-color: #FAF8F5;
+  border-bottom: 1px solid #E5E5E5;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.link-tutte-isole:hover {
+  background-color: #F6EFE6;
+  color: #B85D00;
+}
+
+.link-tutte-isole .freccia-tutte-isole {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+
+.link-tutte-isole:hover .freccia-tutte-isole {
+  transform: translateX(3px);
+}
+
 .gruppo-arcipelago {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 10px 16px 8px;
   font-size: 11.5px;
   font-weight: 700;
@@ -232,6 +303,13 @@ body {
   color: #8C8275;
   background-color: #FAF8F5;
   border-bottom: 1px solid #EAEAEA;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+a.gruppo-arcipelago:hover {
+  background-color: #F6EFE6;
+  color: #B85D00;
 }
 
 .lista-isole + .gruppo-arcipelago {
@@ -487,7 +565,7 @@ body {
 }
 
 .sezione-contenuto {
-  padding: 58px 0 68px;
+  padding: 32px 0;
 }
 
 .titolo-sezione {
@@ -1054,6 +1132,7 @@ body {
     justify-content: space-between;
     padding: 10px 4px;
     font-size: 15px;
+    white-space: normal;
   }
 
   .pannello-isole {
@@ -1086,7 +1165,7 @@ body {
   }
 
   .sezione-contenuto {
-    padding: 34px 0 40px;
+    padding: 24px 0 40px;
   }
 
   .griglia-indicatori-dati,
@@ -1104,5 +1183,126 @@ body {
   .griglia-testimonianze-home {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+}
+/* Catalogo isole (isole.html) */
+.griglia-catalogo-isole {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.scheda-catalogo-isola {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E0D5;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.scheda-catalogo-isola[hidden] {
+  display: none;
+}
+
+.scheda-catalogo-isola:hover {
+  border-color: #D8C7AE;
+  box-shadow: 0 10px 26px rgba(20, 20, 20, 0.06);
+}
+
+.immagine-catalogo-isola {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #E8E5DF;
+  overflow: hidden;
+}
+
+.immagine-catalogo-isola img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.scheda-catalogo-isola:hover .immagine-catalogo-isola img {
+  transform: scale(1.03);
+}
+
+.corpo-catalogo-isola {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.intestazione-catalogo-isola {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.arcipelago-catalogo-isola {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #B85D00;
+}
+
+.abitanti-catalogo-isola {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--testo-secondario);
+  white-space: nowrap;
+}
+
+.titolo-catalogo-isola {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--testo-principale);
+}
+
+.titolo-catalogo-isola a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.titolo-catalogo-isola a:hover {
+  color: #B85D00;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.descrizione-catalogo-isola {
+  font-size: 14px;
+  line-height: 1.56;
+  color: var(--testo-corpo);
+  margin-bottom: 6px;
+  flex-grow: 1;
+}
+
+.piede-catalogo-isola {
+  padding-top: 12px;
+  border-top: 1px solid #EFECE6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 960px) {
+  .griglia-catalogo-isole {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .griglia-catalogo-isole {
+    grid-template-columns: 1fr;
   }
 }
