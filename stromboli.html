@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stromboli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="progetto.html" class="voce-navigazione">Il progetto</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione attiva"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <svg viewBox="0 0 12 12" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 4.5L6 8L9.5 4.5" />
+              </svg>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <div class="gruppo-arcipelago">Isole Eolie</div>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola corrente" aria-current="page">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <div class="gruppo-arcipelago">Isole Egadi</div>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="testimonianze.html" class="voce-navigazione">Testimonianze</a></li>
+          <li><a href="dati.html" class="voce-navigazione">I dati</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+
+        <nav class="percorso-pagina" aria-label="Percorso di navigazione">
+          <a href="isole.html">Isole</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="eolie.html">Eolie</a>
+          <span aria-hidden="true">&gt;</span>
+          <a href="stromboli.html" class="corrente" aria-current="page">Stromboli</a>
+        </nav>
+
+        <h1 class="titolo-principale">Stromboli</h1>
+        <p class="sottotitolo-eroe">
+          Vivere di vertigini in estate e di manutenzione in inverno: la doppia fragilità del lavoro a Stromboli.
+        </p>
+
+        <div class="griglia-mosaico">
+          <article class="scheda-mosaico scheda-principale">
+            <img
+              src="img/paesaggio-stromboli.jpg"
+              alt="Veduta dell'isola di Stromboli con il vulcano e il borgo sul mare"
+            />
+          </article>
+
+          <article class="scheda-mosaico scheda-citazione">
+            <img
+              src="img/giuseppe-scuto.jpg"
+              alt="Ritratto del pescatore Giuseppe Scuto"
+            />
+            <div class="contenuto-scheda">
+              <p class="testo-citazione">
+                “Sbarco il lunedì col traghetto e prego che il mare regga per poter tornare a casa la domenica.”
+              </p>
+              <a href="#testimonianza" class="collegamento-scheda">Giuseppe Scuto, pescatore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-mosaico scheda-grafico-anteprima">
+            <img
+              src="img/grafico-economia-stromboli.jpg"
+              alt="Anteprima grafico dell'economia di Stromboli durante l'anno"
+            />
+            <div class="contenuto-scheda">
+              <a href="#dati" class="collegamento-scheda">Economia durante l'anno &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="testo-introduttivo">
+          La vita a Stromboli segue un doppio ritmo. D'estate l'isola è travolta dal turismo, con migliaia di visitatori
+          attratti dal vulcano e dal mare. D'inverno tutto si capovolge: i traghetti si diradano, le attività chiudono e i
+          pochi residenti si dedicano alla manutenzione e ai mestieri tradizionali, affrontando l'isolamento di
+          un'economia fragile.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="dati">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">I dati visualizzati</h2>
+        <p class="sottotitolo-sezione">
+          La spaccatura tra la frenesia dell'iper-sfruttamento turistico estivo e i mestieri di sussistenza
+        </p>
+
+        <figure class="riquadro-grafico">
+          <img
+            class="immagine-grafico"
+            src="img/grafico-economia-stromboli.jpg"
+            alt="Grafico sulle presenze giornaliere stimate a Stromboli tra inverno ed estate"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="testimonianza">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">La testimonianza di Giuseppe Scuto</h2>
+        <p class="sottotitolo-sezione">Dai charter alle reti</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Le reti della tradizione e il mare d'inverno</h3>
+              <p>
+                Giuseppe Scuto racconta come la pesca resti l'anima di Stromboli quando l'isola si svuota. Nei mesi
+                freddi, lontana la stagione dei charter, i pochi pescatori rimasti sfidano le correnti per garantire il
+                sostentamento: un lavoro duro, scandito dal meteo e dai rari collegamenti con la terraferma.
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>La fragilità dei trasporti e la vita quotidiana</h3>
+              <p>
+                La dipendenza dai traghetti è il nodo della vita insulare: sbarcare il lunedì con i rifornimenti è
+                vitale, ma basta il mare mosso per isolare l'isola. Così, riparare barche e reti diventa l'occupazione
+                principale in attesa dell'estate, in bilico tra isolamento e ripartenza.
+              </p>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img
+              src="img/giuseppe-scuto.jpg"
+              alt="Giuseppe Scuto, pescatore di Stromboli"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="progetto.html">Il progetto</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

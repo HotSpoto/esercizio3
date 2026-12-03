@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonianze - Economia delle isole minori</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="progetto.html" class="voce-navigazione">Il progetto</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <span class="freccia-tendina" aria-hidden="true"></span>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <div class="gruppo-arcipelago">Isole Eolie</div>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <div class="gruppo-arcipelago">Isole Egadi</div>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="testimonianze.html" class="voce-navigazione attiva" aria-current="page">
+              Testimonianze
+            </a>
+          </li>
+          <li><a href="dati.html" class="voce-navigazione">I dati</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe sezione-eroe-compatto">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+        <h1 class="titolo-principale">Testimonianze</h1>
+        <p class="sottotitolo-eroe">
+          Racconti in prima persona dal molo, dai cantieri e dal mare: le voci di chi lavora e resiste sulle isole minori tutto l'anno.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="mario-rossi">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Mario Rossi - Salina</h2>
+        <p class="sottotitolo-sezione">Capomastro e imprenditore edile</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Quando il vento ferma i cantieri</h3>
+              <p>
+                "Se il mare è mosso, la nave cargo con il cemento e i laterizi non attracca e il cantiere si ferma all'istante. Su un'isola non puoi semplicemente fare un salto al magazzino a dieci chilometri: ogni sacco di malta, ogni trave di ferro e ogni pezzo di ricambio dipende dalle condizioni meteo nel Tirreno."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>La corsa contro l'ordinanza estiva</h3>
+              <p>
+                "Da giugno a settembre i lavori rumorosi nei borghi vengono sospesi per non disturbare i turisti. Questo significa che concentriamo tutte le ristrutturazioni delle seconde case e degli alberghi nei mesi più instabili dell'anno, lavorando con il calendario dettato dalle mareggiate."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="salina.html" class="autore-card">Esplora l'isola di Salina &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/mario-rossi.jpg" alt="Ritratto di Mario Rossi a Salina" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="giusy-ferreri">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Giusy Ferreri - Favignana</h2>
+        <p class="sottotitolo-sezione">Ristoratrice e gestrice di struttura ricettiva</p>
+
+        <div class="griglia-testimonianza immagine-sinistra">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Sedici ore al giorno sotto il sole d'agosto</h3>
+              <p>
+                "In estate faccio sedici ore al giorno tra colazioni, forniture al porto e servizio serale. Ad agosto l'isola si riempie fino all'inverosimile e bisogna incassare in quattro mesi tutto quello che serve per pagare affitti, tasse e bollette dell'intero anno solare."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>Il silenzio improvviso di novembre</h3>
+              <p>
+                "A novembre il paese si svuota da un giorno all'altro. Abbassiamo le serrande, gli stagionali rientrano sulla terraferma e lungo le strade del centro non parla più nessuno. Restiamo in pochi a tenere aperta l'isola fino alla primavera successiva."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="favignana.html" class="autore-card">Esplora l'isola di Favignana &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/giusy-ferreri.jpg" alt="Ritratto di Giusy Ferreri a Favignana" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="giuseppe-scuto">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Giuseppe Scuto - Stromboli</h2>
+        <p class="sottotitolo-sezione">Tecnico pendolare e manutentore</p>
+
+        <div class="griglia-testimonianza">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Il pendolarismo appeso al bollettino del mare</h3>
+              <p>
+                "Sbarco il lunedì mattina col primo traghetto da Milazzo e prego che il mare regga fino al fine settimana per poter tornare a casa dalla mia famiglia la domenica. Quando il maestrale blocca gli aliscafi, resti isolato sullo scoglio anche per quattro o cinque giorni di fila."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>Tenere in piedi l'isola d'inverno</h3>
+              <p>
+                "Tra novembre e marzo Stromboli conta poco più di cinquecento abitanti. Nei mesi freddi ci occupiamo della manutenzione ordinaria degli impianti, dei muretti a secco e delle barche tirate in secca: senza questo lavoro silenzioso, a giugno l'isola non potrebbe nemmeno riaprire."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="stromboli.html" class="autore-card">Esplora l'isola di Stromboli &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/giuseppe-scuto.jpg" alt="Ritratto di Giuseppe Scuto a Stromboli" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="giulia-cristaldi">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Giulia Cristaldi - Marettimo</h2>
+        <p class="sottotitolo-sezione">Pescatora e guida escursionistica marittima</p>
+
+        <div class="griglia-testimonianza immagine-sinistra">
+          <div class="colonna-testo-testimonianza">
+            <div class="blocco-racconto">
+              <h3>Due mestieri nella stessa barca</h3>
+              <p>
+                "D'estate accompagno i visitatori lungo le grotte e le calette dell'area marina protetta, adattando la barca alle escursioni giornaliere. Appena finisce settembre smonto i tendalini, rimetto a bordo le nasse e torno a fare il mestiere di famiglia."
+              </p>
+            </div>
+
+            <div class="blocco-racconto">
+              <h3>La pesca di sussistenza nei mesi freddi</h3>
+              <p>
+                "D'inverno riparo le reti sul molo e vivo di pesca di sussistenza, uscendo solo nelle finestre di bonaccia tra una perturbazione e l'altra. Qui la pluriattività non è una scelta romantica: è l'unico modo per restare a vivere sull'isola tutto l'anno."
+              </p>
+            </div>
+
+            <div class="collegamento-testimonianza">
+              <a href="marettimo.html" class="autore-card">Esplora l'isola di Marettimo &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="riquadro-ritratto">
+            <img src="img/giulia-cristaldi.jpg" alt="Ritratto di Giulia Cristaldi a Marettimo" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="progetto.html">Il progetto</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I dati - Economia delle isole minori</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="intestazione-sito" id="intestazione-sito">
+    <div class="contenitore">
+      <nav class="barra-navigazione" aria-label="Navigazione principale">
+        <a href="index.html" class="marchio">Economia delle isole minori</a>
+
+        <button
+          type="button"
+          class="pulsante-burger"
+          id="pulsante-burger"
+          aria-label="Apri menu"
+          aria-expanded="false"
+          aria-controls="menu-principale"
+        >
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+          <span class="linea-burger"></span>
+        </button>
+
+        <ul class="menu-navigazione" id="menu-principale">
+          <li><a href="progetto.html" class="voce-navigazione">Il progetto</a></li>
+          <li class="elemento-tendina">
+            <button
+              type="button"
+              class="voce-navigazione"
+              id="pulsante-isole"
+              aria-expanded="false"
+              aria-controls="tendina-isole"
+            >
+              Le isole
+              <span class="freccia-tendina" aria-hidden="true"></span>
+            </button>
+
+            <div class="pannello-isole" id="tendina-isole" hidden>
+              <div class="gruppo-arcipelago">Isole Eolie</div>
+              <ul class="lista-isole">
+                <li><a href="alicudi.html" class="link-isola">Alicudi</a></li>
+                <li><a href="stromboli.html" class="link-isola">Stromboli</a></li>
+                <li><a href="salina.html" class="link-isola">Salina</a></li>
+              </ul>
+
+              <div class="gruppo-arcipelago">Isole Egadi</div>
+              <ul class="lista-isole">
+                <li><a href="favignana.html" class="link-isola">Favignana</a></li>
+                <li><a href="marettimo.html" class="link-isola">Marettimo</a></li>
+                <li><a href="levanzo.html" class="link-isola">Levanzo</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="testimonianze.html" class="voce-navigazione">Testimonianze</a></li>
+          <li>
+            <a href="dati.html" class="voce-navigazione attiva" aria-current="page">
+              I dati
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sezione-eroe sezione-eroe-compatto">
+      <div class="contenitore">
+        <div class="bagliore-eroe" aria-hidden="true"></div>
+        <h1 class="titolo-principale">I dati</h1>
+        <p class="sottotitolo-eroe">
+          Raccoglie le fonti ufficiali (ISTAT, INPS, Camere di Commercio e enti locali) per quantificare le conseguenze dell'economia bipolare insulare.
+        </p>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="indicatori-sintetici">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Sintesi del divario stagionale</h2>
+        <p class="sottotitolo-sezione">
+          Quattro indicatori chiave per leggere il passaggio tra picco estivo e fermo invernale.
+        </p>
+
+        <div class="griglia-indicatori-dati">
+          <article class="scheda-indicatore-dato">
+            <span class="etichetta-indicatore">Picco estivo</span>
+            <strong class="valore-indicatore">110%</strong>
+            <p class="descrizione-indicatore">
+              Occupazione e saturazione lavorativa nei mesi di maggiore affluenza turistica.
+            </p>
+          </article>
+
+          <article class="scheda-indicatore-dato">
+            <span class="etichetta-indicatore">Fermo invernale</span>
+            <strong class="valore-indicatore">~80%</strong>
+            <p class="descrizione-indicatore">
+              Quota di inattivita o calo stagionale tra novembre e marzo al chiudersi della ricettivita.
+            </p>
+          </article>
+
+          <article class="scheda-indicatore-dato">
+            <span class="etichetta-indicatore">Presidio attivo</span>
+            <strong class="valore-indicatore">~20%</strong>
+            <p class="descrizione-indicatore">
+              Nucleo impegnato d'inverno in pesca costiera, manutenzione edilizia e servizi essenziali.
+            </p>
+          </article>
+
+          <article class="scheda-indicatore-dato">
+            <span class="etichetta-indicatore">Isole censite</span>
+            <strong class="valore-indicatore">6 isole</strong>
+            <p class="descrizione-indicatore">
+              Tre isole delle Eolie e tre delle Egadi messe a confronto su demografia e lavoro.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="grafici-bipolari">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Andamento dell'economia bipolare</h2>
+        <p class="sottotitolo-sezione">
+          Confronto visivo tra la pressione del turismo estivo e la contrazione invernale.
+        </p>
+
+        <div class="griglia-bipolare">
+          <article class="colonna-bipolare">
+            <h3 class="titolo-colonna-bipolare">Economia in estate</h3>
+            <figure class="riquadro-dato-bipolare">
+              <img
+                src="img/economia-estate.jpg"
+                alt="Grafico del picco lavorativo estivo al 110%"
+              />
+            </figure>
+            <p class="didascalia-bipolare">
+              Occupazione al 110%: doppi turni, ricettivita, noleggio nautico ed escursioni.
+            </p>
+          </article>
+
+          <article class="colonna-bipolare">
+            <h3 class="titolo-colonna-bipolare">Economia in inverno</h3>
+            <figure class="riquadro-dato-bipolare">
+              <img
+                src="img/economia-inverno.jpg"
+                alt="Grafico dell'inattivita invernale che sfiora l'80%"
+              />
+            </figure>
+            <p class="didascalia-bipolare">
+              Tasso di inattivita che sfiora l'80%: resta attivo solo il presidio di sussistenza e ripristino.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="quadro-comparativo">
+      <div class="contenitore">
+        <div class="intestazione-filtro-dati">
+          <div>
+            <h2 class="titolo-sezione">Confronto per isola</h2>
+            <p class="sottotitolo-sezione senza-margine-inferiore">
+              Come cambia il lavoro tra estate e inverno nei sei centri insulari analizzati.
+            </p>
+          </div>
+
+          <div class="gruppo-filtri-arcipelago" role="group" aria-label="Filtra per arcipelago">
+            <button type="button" class="pulsante-filtro attivo" data-filtro="tutte">Tutte</button>
+            <button type="button" class="pulsante-filtro" data-filtro="eolie">Isole Eolie</button>
+            <button type="button" class="pulsante-filtro" data-filtro="egadi">Isole Egadi</button>
+          </div>
+        </div>
+
+        <div class="griglia-schede-isole-dati" id="griglia-schede-isole-dati">
+          <article class="scheda-isola-dati" data-arcipelago="eolie">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Eolie</span>
+                <h3 class="nome-isola-dati"><a href="alicudi.html">Alicudi</a></h3>
+              </div>
+              <span class="badge-abitanti">~70 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Micro-ricettivita e trasporto bagagli e merci tramite muli.</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Edilizia di manutenzione e pesca costiera artigianale.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: Camera di Commercio Messina, ISTAT, INPS</span>
+              <a href="alicudi.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-isola-dati" data-arcipelago="eolie">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Eolie</span>
+                <h3 class="nome-isola-dati"><a href="stromboli.html">Stromboli</a></h3>
+              </div>
+              <span class="badge-abitanti">~500 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Guide vulcanologiche, escursionismo nautico e ristorazione.</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Manutenzione sentieri, edilizia di ripristino e servizi pubblici locali.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: INGV, Comune di Lipari, ISTAT</span>
+              <a href="stromboli.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-isola-dati" data-arcipelago="eolie">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Eolie</span>
+                <h3 class="nome-isola-dati"><a href="salina.html">Salina</a></h3>
+              </div>
+              <span class="badge-abitanti">~2.581 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Enologia turistica, ospitalita boutique e noleggio nautico.</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Agricoltura (vigne, capperi), pesca e impiego pubblico scolastico.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: Consorzio Malvasia, ISTAT, Centro Impiego</span>
+              <a href="salina.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-isola-dati" data-arcipelago="egadi">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Egadi</span>
+                <h3 class="nome-isola-dati"><a href="favignana.html">Favignana</a></h3>
+              </div>
+              <span class="badge-abitanti">~4.289 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Noleggio nautico intensivo, ristorazione e turismo culturale (ex Tonnara).</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Pesca professionale, cantieristica navale minore e manutenzione edilizia.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: Camera di Commercio Trapani, Comune Favignana</span>
+              <a href="favignana.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-isola-dati" data-arcipelago="egadi">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Egadi</span>
+                <h3 class="nome-isola-dati"><a href="marettimo.html">Marettimo</a></h3>
+              </div>
+              <span class="badge-abitanti">~300 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Diving center, barche taxi (giri delle grotte) e affittacamere.</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Pesca artigianale e piccola manutenzione imbarcazioni.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: Guardia Costiera, ISTAT, INPS</span>
+              <a href="marettimo.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+
+          <article class="scheda-isola-dati" data-arcipelago="egadi">
+            <div class="testata-isola-dati">
+              <div>
+                <span class="sottotitolo-arcipelago">Isole Egadi</span>
+                <h3 class="nome-isola-dati"><a href="levanzo.html">Levanzo</a></h3>
+              </div>
+              <span class="badge-abitanti">~226 abitanti</span>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Motore economico estivo</span>
+              <p>Escursionismo di giornata (turismo "mordi e fuggi" da Trapani).</p>
+            </div>
+
+            <div class="dettaglio-stagione-dati">
+              <span class="etichetta-stagione">Sussistenza invernale</span>
+              <p>Pesca di sussistenza e manutenzione ordinaria delle seconde case.</p>
+            </div>
+
+            <div class="piede-isola-dati">
+              <span class="fonti-isola-dati">Fonti: Comune di Favignana, ISTAT</span>
+              <a href="levanzo.html" class="link-scheda-isola">Scheda isola &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="separatore-sezione" />
+
+    <section class="sezione-contenuto" id="fonti-ufficiali">
+      <div class="contenitore">
+        <h2 class="titolo-sezione">Fonti e lettura dei dati</h2>
+        <p class="sottotitolo-sezione">
+          Limiti statistici della stagionalita insulare e archivi di riferimento.
+        </p>
+
+        <div class="griglia-fonti-dati">
+          <article class="scheda-fonte-dato">
+            <h3>ISTAT e INPS</h3>
+            <p>
+              Rilevazioni demografiche comunali, residenti effettivi e andamenti dei rapporti di lavoro stagionali e intermittenti.
+            </p>
+          </article>
+
+          <article class="scheda-fonte-dato">
+            <h3>Camere di Commercio ed enti locali</h3>
+            <p>
+              Registri delle imprese attive, attivita ricettive e nautiche, ordinanze comunali e dati amministrativi di territorio.
+            </p>
+          </article>
+
+          <article class="scheda-fonte-dato">
+            <h3>Presidi tecnici e marittimi</h3>
+            <p>
+              Osservazioni su collegamenti marittimi, condizioni del mare, attivita portuali e filiere agro-ittiche locali (INGV, Guardia Costiera, consorzi).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-di-pagina">
+    <div class="contenitore contenuto-pie-di-pagina">
+      <a href="index.html" class="marchio-pie-di-pagina">Economia delle isole minori</a>
+      <nav class="navigazione-pie-di-pagina" aria-label="Navigazione secondaria">
+        <a href="progetto.html">Il progetto</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="isole.html">Le isole</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="testimonianze.html">Testimonianze</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="dati.html">I dati</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const intestazione = document.getElementById("intestazione-sito");
+    const pulsanteBurger = document.getElementById("pulsante-burger");
+    const menuPrincipale = document.getElementById("menu-principale");
+    const pulsanteIsole = document.getElementById("pulsante-isole");
+    const tendinaIsole = document.getElementById("tendina-isole");
+
+    function chiudiMenuBurger() {
+      pulsanteBurger.setAttribute("aria-expanded", "false");
+      pulsanteBurger.setAttribute("aria-label", "Apri menu");
+      menuPrincipale.classList.remove("aperto");
+    }
+
+    function chiudiTendinaIsole() {
+      pulsanteIsole.setAttribute("aria-expanded", "false");
+      tendinaIsole.hidden = true;
+    }
+
+    pulsanteBurger.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteBurger.getAttribute("aria-expanded") === "true";
+      if (aperto) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      } else {
+        pulsanteBurger.setAttribute("aria-expanded", "true");
+        pulsanteBurger.setAttribute("aria-label", "Chiudi menu");
+        menuPrincipale.classList.add("aperto");
+      }
+    });
+
+    pulsanteIsole.addEventListener("click", (evento) => {
+      evento.stopPropagation();
+      const aperto = pulsanteIsole.getAttribute("aria-expanded") === "true";
+      pulsanteIsole.setAttribute("aria-expanded", String(!aperto));
+      tendinaIsole.hidden = aperto;
+    });
+
+    document.addEventListener("click", (evento) => {
+      if (!tendinaIsole.hidden && !tendinaIsole.contains(evento.target) && evento.target !== pulsanteIsole) {
+        chiudiTendinaIsole();
+      }
+      if (menuPrincipale.classList.contains("aperto") && !intestazione.contains(evento.target)) {
+        chiudiMenuBurger();
+        chiudiTendinaIsole();
+      }
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        if (!tendinaIsole.hidden) {
+          chiudiTendinaIsole();
+          pulsanteIsole.focus();
+        } else if (menuPrincipale.classList.contains("aperto")) {
+          chiudiMenuBurger();
+          pulsanteBurger.focus();
+        }
+      }
+    });
+
+    const pulsantiFiltro = document.querySelectorAll(".pulsante-filtro");
+    const schedeIsole = document.querySelectorAll(".scheda-isola-dati");
+
+    pulsantiFiltro.forEach((pulsante) => {
+      pulsante.addEventListener("click", () => {
+        const filtro = pulsante.getAttribute("data-filtro");
+
+        pulsantiFiltro.forEach((p) => p.classList.remove("attivo"));
+        pulsante.classList.add("attivo");
+
+        schedeIsole.forEach((scheda) => {
+          const arcipelago = scheda.getAttribute("data-arcipelago");
+          const visibile = filtro === "tutte" || arcipelago === filtro;
+          scheda.hidden = !visibile;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
